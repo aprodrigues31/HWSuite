@@ -10,6 +10,10 @@ on:
         description: Version to submit (empty = the latest release)
         required: false
         default: ''
+      dry_run:
+        description: Only generate and show the manifests (nothing is submitted)
+        type: boolean
+        default: false
 
 jobs:
   update:
@@ -31,4 +35,4 @@ jobs:
           if (-not $version) {
             $version = (gh release view --repo "${{ github.repository }}" --json tagName --jq .tagName).TrimStart('v')
           }
-          ./tools/winget-update.ps1 -Version $version -Token $env:WINGET_TOKEN
+          ./tools/winget-update.ps1 -Version $version -Token $env:WINGET_TOKEN -DryRun:$${{ inputs.dry_run }}
