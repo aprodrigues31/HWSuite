@@ -139,7 +139,7 @@ Cada provedor implementa `IInventoryProvider` e só preenche o modelo comum; os 
 
 ## Autor
 
-Alexandre Rodrigues — [aprodrigues31@gmail.com](mailto:aprodrigues31@gmail.com)
+[aprodrigues31](https://github.com/aprodrigues31)
 
 ## Licença
 

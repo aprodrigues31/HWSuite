@@ -25,7 +25,7 @@ o número do build é a execução do GitHub Actions que o gerou e o commit é o
 
 ### Alterado
 - **Versão portátil em um único arquivo**: o pacote traz só o `HWSuite.Gui.exe`.
-- Autor: Alexandre Rodrigues (aprodrigues31@gmail.com) no executável, no instalador, na tela Sobre e no README.
+- Autor: aprodrigues31 no executável, no instalador, na tela Sobre e no README.
 
 ## [0.26.1] - 2026-11-08
 

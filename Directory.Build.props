@@ -17,10 +17,10 @@
     <AssemblyVersion>$(VersionPrefix).0</AssemblyVersion>
     <FileVersion>$(VersionPrefix).$(BuildNumber)</FileVersion>
     <InformationalVersion>$(VersionPrefix)+build.$(BuildNumber)</InformationalVersion>
-    <Authors>Alexandre Rodrigues</Authors>
-    <Company>Alexandre Rodrigues</Company>
+    <Authors>aprodrigues31</Authors>
+    <Company>aprodrigues31</Company>
     <Product>HWSuite</Product>
-    <Copyright>Copyright © 2026 Alexandre Rodrigues (aprodrigues31@gmail.com)</Copyright>
+    <Copyright>Copyright © 2026 aprodrigues31</Copyright>
     <PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/aprodrigues31/HWSuite</RepositoryUrl>
     <!-- Localized user-facing strings live in HWSuite.Core/Localization; CA1303 does not apply. -->

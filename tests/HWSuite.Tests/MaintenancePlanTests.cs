@@ -53,12 +53,12 @@ public class MaintenancePlanTests
     public void TaskXmlIsValid()
     {
         var plan = new MaintenanceSchedule([DayOfWeek.Wednesday, DayOfWeek.Monday], new TimeOnly(3, 30), TuneupTasks.Cleanup, false);
-        var xml = MaintenancePlan.TaskXml(plan, @"C:\Program Files\HWSuite\hwsuite.exe", @"PC\Alexandre & co", new DateTime(2026, 11, 13), "Maintenance");
+        var xml = MaintenancePlan.TaskXml(plan, @"C:\Program Files\HWSuite\hwsuite.exe", @"PC\User & co", new DateTime(2026, 11, 13), "Maintenance");
         var doc = System.Xml.Linq.XDocument.Parse(xml.Replace("UTF-16", "UTF-8", StringComparison.Ordinal));
         var ns = doc.Root!.Name.Namespace;
         Assert.Equal("2026-11-13T03:30:00", doc.Descendants(ns + "StartBoundary").Single().Value);
         Assert.Equal(["Monday", "Wednesday"], doc.Descendants(ns + "DaysOfWeek").Single().Elements().Select(e => e.Name.LocalName));
-        Assert.Equal(@"PC\Alexandre & co", doc.Descendants(ns + "UserId").Single().Value);
+        Assert.Equal(@"PC\User & co", doc.Descendants(ns + "UserId").Single().Value);
         Assert.Equal("HighestAvailable", doc.Descendants(ns + "RunLevel").Single().Value);
     }
 
